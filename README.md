@@ -389,4 +389,13 @@ This project is released under the MIT License. See the `LICENSE` file for detai
 
 ## Citation
 
-Citation here later.
+```bibtex
+@article{Chati2026.07.20.733558,
+  author = {Chati, Prathamesh M. and Lashkari, Vishal D. and Salhotra, Ankit and Bruno, Peter M. and Ntranos, Vasilis},
+  title = {PepCL: A replay-based continual learning framework for updating peptide-MHC models},
+  journal = {bioRxiv},
+  year = {2026},
+  doi = {10.64898/2026.07.20.733558},
+  url = {https://doi.org/10.64898/2026.07.20.733558}
+}
+```

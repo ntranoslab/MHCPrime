@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use MHCPrime, please cite this software."
+type: software
+title: "MHCPrime: A Peptide-MHC Class I Prediction Model"
+authors:
+  - family-names: "Chati"
+    given-names: "Prathamesh"
+repository-code: "https://github.com/ntranoslab/MHCPrime"
+license: "MIT"
+version: "0.1.0"
